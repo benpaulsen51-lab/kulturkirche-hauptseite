@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kulturkirche Beuthen e.V. – Dorfkirche Großbeuthen</title>
+  <meta name="description" content="Kulturkirche Beuthen e.V.: Konzerte, Lesungen und Begegnungen in der barocken Fachwerkkirche von Großbeuthen bei Trebbin.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/stil.css">
+</head>
+<body>
+
+<header class="kopf">
+  <div class="huelle">
+    <a class="marke" href="#start">
+      <img src="assets/kirche.png" alt="">
+      <span>Kulturkirche<small>Beuthen e.V.</small></span>
+    </a>
+    <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="navi">Menü</button>
+    <nav class="navi" id="navi" aria-label="Hauptnavigation">
+      <a href="#termine">Termine</a>
+      <a href="#kirche">Die Kirche</a>
+      <a href="#verein">Der Verein</a>
+      <a href="#besuch">Besuch &amp; Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="buehne" id="start">
+    <div class="huelle">
+      <h1 class="sr">Kulturkirche Beuthen e.V.</h1>
+      <img src="assets/logo.png" alt="Logo der Kulturkirche Beuthen e.V.: Zeichnung der Fachwerkkirche mit Turm und Baum">
+      <p>Eine barocke Fachwerkkirche mitten im Dorf, über 300 Jahre alt, und ein Verein, der sie mit Musik, Worten und Begegnungen lebendig hält.</p>
+      <div class="knopf-reihe">
+        <a class="knopf voll" href="#termine">Nächste Veranstaltungen</a>
+        <a class="knopf" href="#kirche">Zur Geschichte</a>
+      </div>
+    </div>
+  </section>
+
+  <figure class="fotoband">
+    <img src="assets/fotos/kirche-strasse.jpg" srcset="assets/fotos/kirche-strasse-klein.jpg 800w, assets/fotos/kirche-strasse.jpg 1600w" sizes="100vw" alt="Die Dorfkirche Großbeuthen im Frühling: Backsteinturm, weißes Fachwerk-Kirchenschiff mit rotem Dach, davor Bäume und Wiese">
+  </figure>
+
+  <!-- TERMINE: werden automatisch von der Termine-Seite geladen -->
+  <section class="abschnitt" id="termine">
+    <div class="huelle">
+      <span class="ueberschrift-klein">Programm</span>
+      <h2>Die nächsten Veranstaltungen</h2>
+      <div id="termin-vorschau" aria-live="polite"><p class="hinweis">Termine werden geladen …</p></div>
+      <p style="margin-top:1.8rem"><a class="knopf" id="alle-termine" href="#">Alle Termine &amp; Rückblick</a></p>
+    </div>
+  </section>
+
+  <!-- DIE KIRCHE: fester Inhalt -->
+  <section class="abschnitt getoent" id="kirche">
+    <div class="huelle">
+      <p class="entwurf"><strong>Bitte gegenlesen:</strong> Die Baugeschichte stützt sich auf Angaben der Stadt Trebbin. Gelb markierte Stellen können noch ergänzt werden.</p>
+      <div class="zweispaltig">
+        <div>
+          <span class="ueberschrift-klein">Die Kirche</span>
+          <h2>Die Dorfkirche Großbeuthen</h2>
+          <p class="einleitung">Mitten in Großbeuthen, einem Ortsteil der Stadt Trebbin im Landkreis Teltow-Fläming, steht eine Kirche, wie es sie in Brandenburg nur noch selten gibt: ein schlichter Fachwerkbau aus dem frühen 18. Jahrhundert mit einem später angefügten Backsteinturm.</p>
+          <p>Errichtet wurde die Kirche in den Jahren 1713 und 1714 in Fachwerkbauweise. Ihr ursprünglicher Turm galt schon gegen Ende des 18. Jahrhunderts als baufällig; 1847 erhielt die Kirche den massiven Turm aus Backstein, der sie bis heute prägt und weithin sichtbar ist.</p>
+          <p>Wer eintritt, steht in einem Innenraum im Stil des <em>Bauernbarock</em>: bemaltes Holz, eine Ausstattung von ländlicher Handwerkskunst und eine Decke, die als Sternenhimmel gestaltet ist. Wappen erinnern an die Familie von Goertzke, die über 300 Jahre bis 1945 in Beuthen ansässig war und mit der Geschichte von Dorf und Kirche eng verbunden ist.</p>
+          <p>Die Dorfkirche ist vom Brandenburgischen Landesamt für Denkmalpflege als Baudenkmal anerkannt. Nach Jahrzehnten des Verfalls wird sie nun restauriert.</p>
+          <p><span class="platzhalter">[Hier ggf. ergänzen: Patronat, Ausstattungsstücke wie Kanzel, Altar, Orgel oder Glocken, Restaurierungen nach 1990, besondere Geschichten aus dem Dorf.]</span></p>
+        </div>
+        <div>
+          <figure class="foto-hoch">
+            <img src="assets/fotos/kirche-turm.jpg" alt="Der Backsteinturm von 1847 mit Uhr und spitzem Helm neben dem Fachwerk-Kirchenschiff" loading="lazy">
+            <figcaption>Der Backsteinturm von 1847</figcaption>
+          </figure>
+          <ol class="zeitleiste">
+            <li><span class="jahr">1713/14</span>Bau der Fachwerkkirche</li>
+            <li><span class="jahr">1796</span>Der alte Turm gilt als baufällig</li>
+            <li><span class="jahr">1847</span>Neubau des massiven Backsteinturms</li>
+            <li><span class="jahr">bis 1945</span>Über 300 Jahre ist die Familie von Goertzke in Beuthen ansässig</li>
+            <li><span class="jahr">2024</span>Bürgerinnen und Bürger gründen den Verein Kulturkirche Beuthen e.V. (Satzung vom 7. August 2024)</li>
+            <li><span class="jahr">heute</span>Nach Jahrzehnten des Verfalls wird die Kirche restauriert und wird zum Ort für Kultur und Begegnung</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="abschnitt" id="galerie">
+    <div class="huelle">
+      <span class="ueberschrift-klein">Ansichten</span>
+      <h2>Die Kirche im Bild</h2>
+      <div class="galerie">
+        <button type="button" data-gross="assets/fotos/kirche-strasse.jpg"><img src="assets/fotos/kirche-strasse-klein.jpg" alt="Die Kirche von der Dorfstraße aus, mit Turm und Bäumen" loading="lazy"></button>
+        <button type="button" data-gross="assets/fotos/kirche-turm.jpg"><img src="assets/fotos/kirche-turm-klein.jpg" alt="Turm und Kirchenschiff vor blauem Himmel" loading="lazy"></button>
+        <button type="button" data-gross="assets/fotos/kirche-turm-vorn.jpg"><img src="assets/fotos/kirche-turm-vorn-klein.jpg" alt="Der Backsteinturm von vorn mit Eingangsportal" loading="lazy"></button>
+        <button type="button" data-gross="assets/fotos/kirche-baeume.jpg"><img src="assets/fotos/kirche-baeume-klein.jpg" alt="Die Kirche zwischen alten Bäumen" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+  <dialog class="leuchtkasten" id="leuchtkasten"><button type="button" class="schliessen" data-schliessen>Schließen ✕</button><img alt=""></dialog>
+
+  <section class="abschnitt sternenhimmel">
+    <div class="huelle">
+      <span class="ueberschrift-klein" style="text-align:center">Unter dem Sternenhimmel</span>
+      <p class="zitat">Die bemalte Decke der Kirche zeigt einen Sternenhimmel. Unter ihm sollen Konzerte, Lesungen und Begegnungen stattfinden.</p>
+    </div>
+  </section>
+
+  <!-- DER VEREIN: fester Inhalt -->
+  <section class="abschnitt" id="verein">
+    <div class="huelle">
+      <p class="entwurf"><strong>Noch offen:</strong> Namen des Vorstands, Beitragshöhe, Bankverbindung und Telefon. Bitte die gelb markierten Stellen ersetzen.</p>
+      <div class="zweispaltig">
+        <div>
+          <span class="ueberschrift-klein">Der Verein</span>
+          <h2>Kulturkirche Beuthen e.V.</h2>
+          <p class="einleitung">Nachdem die Großbeuthener Kirche nach Jahrzehnten des Verfalls nun endlich restauriert wird, möchte unser Verein sie über die kirchliche Nutzung hinaus mit Leben erfüllen.</p>
+          <p>Der Verein wird durch eine breite Bürgerbeteiligung getragen. Wir möchten das Vorhandene bewahren und die dörflichen Strukturen, also auch die anderen Vereine im Ort, weiter miteinander vernetzen. Im August 2024 haben sich dafür Bürgerinnen und Bürger aus Groß- und Kleinbeuthen und andere Interessierte zusammengeschlossen. Unser Verein soll keine Konkurrenz zu bestehenden Angeboten sein, sondern sie ergänzen und miteinander verbinden.</p>
+          <h3>Was wir vorhaben</h3>
+          <ul>
+            <li>Konzerte und Lesungen</li>
+            <li>Ausstellungen</li>
+            <li>Einen Treffpunkt für Kinder und Jugendliche</li>
+            <li>Austausch zwischen den Generationen</li>
+            <li>Vernetzung mit den anderen Vereinen im Dorf</li>
+          </ul>
+          <h3>Unser Zweck laut Satzung</h3>
+          <p>Der Verein fördert in Groß- und Kleinbeuthen Kunst und Kultur, Denkmalschutz und Denkmalpflege, Heimatpflege und Heimatkunde, Natur- und Landschaftsschutz, Religion und Brauchtum, Toleranz und Völkerverständigung, den Austausch zwischen den Generationen sowie bürgerschaftliches Engagement. Dazu gehören die Erhaltung der Dorfkirche Großbeuthen und des Burgwalls der Nutheburg in Kleinbeuthen, das Sammeln und Veröffentlichen ortsgeschichtlicher Zeugnisse und die Zusammenarbeit mit anderen Gruppen und Vereinen. Der Verein ist selbstlos tätig und verfolgt laut Satzung ausschließlich gemeinnützige Zwecke.</p>
+        </div>
+        <div>
+          <h3>Vorstand</h3>
+          <p><span class="platzhalter">[Name]</span>, 1. Vorsitzende/r<br><span class="platzhalter">[Name]</span>, 2. Vorsitzende/r<br><span class="platzhalter">[Name]</span>, Schatzmeister/in</p>
+          <p style="font-size:1rem;color:var(--tinte-2)">Der Vorstand arbeitet ehrenamtlich und wird für zwei Jahre gewählt.</p>
+          <h3 style="margin-top:2rem">Mitglied werden</h3>
+          <p>Jede Hand und jede Stimme hilft. Mitglied werden kann jede Person und jede Organisation, die unsere Ziele unterstützt. Als <strong>aktives Mitglied</strong> arbeiten Sie mit und stimmen in der Mitgliederversammlung ab. Als <strong>Fördermitglied</strong> unterstützen Sie uns finanziell und ideell.</p>
+          <p>Der Aufnahmeantrag wird schriftlich an den Vorstand gestellt. Wir schicken ihn gern zu, oder Sie sprechen uns bei einer Veranstaltung an. Den Beitrag legt die Mitgliederversammlung fest: <span class="platzhalter">[… € im Jahr]</span>.</p>
+          <h3 style="margin-top:2rem">Spenden</h3>
+          <p>Jeder Beitrag fließt in den Erhalt der Kirche und in unser Programm.<br>
+            Kontoinhaber: Kulturkirche Beuthen e.V.<br>
+            IBAN: <span class="platzhalter">[DE.. .... .... .... .... ..]</span><br>
+            Bank: <span class="platzhalter">[…]</span><br>
+            <span class="platzhalter">[Spendenquittungen erst erwähnen, wenn das Finanzamt die Gemeinnützigkeit bestätigt hat.]</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BESUCH & KONTAKT -->
+  <section class="abschnitt getoent" id="besuch">
+    <div class="huelle zweispaltig">
+      <div>
+        <span class="ueberschrift-klein">Besuch</span>
+        <h2>So finden Sie uns</h2>
+        <p>Dorfkirche Großbeuthen<br><span class="platzhalter">[Straße und Hausnummer]</span><br>14959 Trebbin, OT Großbeuthen</p>
+        <p>Die Kirche ist zu unseren Veranstaltungen geöffnet. <span class="platzhalter">[Weitere Öffnungszeiten oder Schlüssel-Ansprechpartner?]</span></p>
+        <p><a href="https://www.openstreetmap.org/search?query=Gro%C3%9Fbeuthen%2C%20Trebbin" target="_blank" rel="noopener">Karte auf OpenStreetMap öffnen</a></p>
+      </div>
+      <div>
+        <span class="ueberschrift-klein">Kontakt</span>
+        <h2>Schreiben Sie uns</h2>
+        <p>Kulturkirche Beuthen e.V.<br>Bürgerhaus<br>Am Anger 18<br>14959 Trebbin, OT Großbeuthen</p>
+        <p>E-Mail: <!-- vorläufige Kontaktadresse, bis es eine Vereins-E-Mail gibt --><a class="email" data-u="benpaulsen51" data-d="gmail.com" href="#">benpaulsen51 [at] gmail [punkt] com</a><br>Telefon: <span class="platzhalter">[…]</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss-bereich">
+  <div class="huelle">
+    <div>
+      <img src="assets/logo-hell.png" alt="Kulturkirche Beuthen e.V.">
+      <p>Kultur und Begegnung in der Dorfkirche Großbeuthen.</p>
+    </div>
+    <div>
+      <h4>Seiten</h4>
+      <ul>
+        <li><a href="#kirche">Die Kirche</a></li>
+        <li><a href="#verein">Der Verein</a></li>
+        <li><a class="link-termine" href="#">Alle Termine</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+    </div>
+    <div class="fuss-unten">© <span id="jahr"></span> Kulturkirche Beuthen e.V.</div>
+  </div>
+</footer>
+
+<script src="assets/einstellungen.js"></script>
+<script src="assets/termine.js"></script>
+<script>
+  document.getElementById("jahr").textContent = new Date().getFullYear();
+  // Menü auf dem Handy
+  const knopf = document.querySelector(".menue-knopf"), navi = document.getElementById("navi");
+  knopf.addEventListener("click", () => { const o = navi.classList.toggle("offen"); knopf.setAttribute("aria-expanded", o); });
+  navi.addEventListener("click", (e) => { if (e.target.tagName === "A") navi.classList.remove("offen"); });
+
+  // Galerie: Foto groß anzeigen
+  const kasten = document.getElementById("leuchtkasten");
+  document.querySelectorAll(".galerie button").forEach((b) => b.addEventListener("click", () => {
+    const img = kasten.querySelector("img");
+    img.src = b.dataset.gross; img.alt = b.querySelector("img").alt;
+    kasten.showModal();
+  }));
+  kasten.addEventListener("click", () => kasten.close());
+
+  // Vorschau der nächsten Termine von der Termine-Seite
+  const basis = (window.TERMINE_SEITE || "").replace(/\/$/, "");
+  const seite = basis + "/";
+  document.getElementById("alle-termine").href = seite;
+  document.querySelectorAll(".link-termine").forEach((a) => (a.href = seite));
+  const ziel = document.getElementById("termin-vorschau");
+  Termine.laden(basis + "/daten/veranstaltungen.json").then(({ aktuell }) => {
+    if (!aktuell.length) {
+      ziel.innerHTML = '<p class="hinweis">Zurzeit sind keine Veranstaltungen angekündigt. Schauen Sie bald wieder vorbei oder werfen Sie einen Blick in den Rückblick.</p>';
+      return;
+    }
+    ziel.innerHTML = '<ul class="termin-liste">' +
+      aktuell.slice(0, 4).map((e) => Termine.listenEintrag(e, seite + "#t" + e._id)).join("") + "</ul>";
+  }).catch(() => {
+    ziel.innerHTML = '<p class="hinweis">Die Termine konnten gerade nicht geladen werden. <a href="' + Termine.esc(seite) + '">Zur Terminseite</a></p>';
+  });
+</script>
+<script>document.querySelectorAll("a.email").forEach(function(a){var m=a.dataset.u+"@"+a.dataset.d;a.href="mailto:"+m;a.textContent=m;});</script>
+</body>
+</html>
