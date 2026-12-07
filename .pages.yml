@@ -1,0 +1,72 @@
+# Pages CMS (https://app.pagescms.org): Texte der Hauptseite bearbeiten.
+# Leere Felder zeigen auf der Webseite weiter den gelben Platzhalter.
+content:
+  - name: texte
+    label: Texte der Webseite
+    icon: TextFont
+    type: file
+    path: inhalt/texte.json
+    fields:
+      - name: hinweise_anzeigen
+        label: Gelbe Hinweiskästen anzeigen (vor dem Veröffentlichen ausschalten)
+        type: boolean
+      - name: kirche_text
+        label: "Die Kirche: Text"
+        type: rich-text
+      - name: verein_text
+        label: "Der Verein: Einleitung"
+        type: rich-text
+      - name: vorhaben
+        label: "Der Verein: Was wir vorhaben"
+        type: rich-text
+      - name: zweck
+        label: "Der Verein: Zweck laut Satzung"
+        type: rich-text
+      - name: mitglied_text
+        label: "Mitglied werden: Text"
+        type: rich-text
+      - name: vorsitz_1
+        label: Name 1. Vorsitzende/r
+        type: string
+      - name: vorsitz_2
+        label: Name 2. Vorsitzende/r
+        type: string
+      - name: schatzmeister
+        label: Name Schatzmeister/in
+        type: string
+      - name: beitrag
+        label: Mitgliedsbeitrag (z. B. "24 € im Jahr")
+        type: string
+      - name: iban
+        label: IBAN
+        type: string
+      - name: bank
+        label: Bank
+        type: string
+      - name: spenden_hinweis
+        label: Satz unter der Bankverbindung (z. B. "Spendenquittungen stellen wir gern aus.")
+        type: string
+      - name: kirche_adresse
+        label: Adresse der Kirche (Straße und Hausnummer)
+        type: string
+      - name: oeffnungszeiten
+        label: Öffnungszeiten / Ansprechpartner für die Kirche
+        type: string
+      - name: email
+        label: Kontakt-E-Mail
+        type: string
+      - name: telefon
+        label: Telefon
+        type: string
+      - name: registergericht
+        label: "Impressum: Registergericht (z. B. Amtsgericht Potsdam)"
+        type: string
+      - name: registernummer
+        label: "Impressum: Registernummer (VR …)"
+        type: string
+      - name: fotograf
+        label: "Impressum: Fotos von"
+        type: string
+      - name: zeichner
+        label: "Impressum: Logo/Zeichnung von"
+        type: string

@@ -59,6 +59,16 @@ In Pages CMS das Projekt öffnen → **Collaborators → Invite collaborator** �
 
 Tipp: Mindestens zwei Verwalter, damit der Verein nie ausgesperrt ist. Alle Änderungen bleiben mit Datum in der Versionsgeschichte und lassen sich rückgängig machen.
 
+## Feste Texte bearbeiten (Hauptseite)
+
+Auch die Texte der Hauptseite lassen sich in Pages CMS bearbeiten:
+1. [app.pagescms.org](https://app.pagescms.org) öffnen, mit GitHub anmelden.
+2. Falls nötig: **Install / Add repository** und **kulturkirche-hauptseite** freigeben.
+3. Das Repository **kulturkirche-hauptseite** öffnen und links **Texte der Webseite** wählen.
+4. Felder ausfüllen (z. B. Vorstand, IBAN, Telefon) und **Save** klicken. Nach etwa 1 Minute ist alles online.
+
+Leere Felder zeigen weiter den gelben Platzhalter. Wenn alles ausgefüllt ist, den Haken bei **Gelbe Hinweiskästen anzeigen** entfernen.
+
 ## Vor dem Start bitte ausfüllen
 In `hauptseite/index.html`, `impressum.html` und `datenschutz.html` sind alle offenen Angaben **gelb markiert** (`class="platzhalter"`). Wenn alles ausgefüllt ist, die gelben Hinweiskästen (`class="entwurf"`) löschen.
 Der Geschichtstext ist ein Entwurf auf Grundlage der Angaben der Stadt Trebbin und sollte vom Verein geprüft werden.

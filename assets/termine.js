@@ -110,5 +110,5 @@
       </div>`;
   }
 
-  window.Termine = { laden, karte, listenEintrag, detail, datumText, esc };
+  window.Termine = { laden, karte, listenEintrag, detail, datumText, esc, markdown };
 })();
