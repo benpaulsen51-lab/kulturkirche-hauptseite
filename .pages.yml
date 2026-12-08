@@ -47,10 +47,10 @@ content:
         label: IBAN
         type: string
       - name: bank
-        label: Bank
+        label: BIC
         type: string
       - name: spenden_hinweis
-        label: Satz unter der Bankverbindung (z. B. "Spendenquittungen stellen wir gern aus.")
+        label: Hinweis unter der Bankverbindung (Steuer/Spendennachweis)
         type: string
       - name: kirche_adresse
         label: Adresse der Kirche (Straße und Hausnummer)
