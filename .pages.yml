@@ -1,5 +1,11 @@
 # Pages CMS (https://app.pagescms.org): Texte der Hauptseite bearbeiten.
 # Leere Felder zeigen auf der Webseite weiter den gelben Platzhalter.
+# merge: true behält Angaben, die hier nicht als Feld stehen
+# (frei bearbeitete Texte, Reihenfolge der Fotos aus dem Bearbeiten-Modus der Vorschau).
+settings:
+  content:
+    merge: true
+
 content:
   - name: texte
     label: Texte der Webseite
