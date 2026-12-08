@@ -70,9 +70,3 @@ content:
       - name: registernummer
         label: "Impressum: Registernummer (VR …)"
         type: string
-      - name: fotograf
-        label: "Impressum: Fotos von"
-        type: string
-      - name: zeichner
-        label: "Impressum: Logo/Zeichnung von"
-        type: string
