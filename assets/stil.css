@@ -163,7 +163,7 @@ dialog.detail .schliessen { position: sticky; top: 0; float: right; margin: .6re
   .navi.immer { display: flex; position: static; flex-direction: row; gap: 1rem; padding: 0; border: 0; background: none; }
   .navi.immer a { padding: .3rem 0; border-bottom: 1px solid transparent; font-size: .85rem; }
 }
-@media (max-width: 480px) { .kopf:has(.navi.immer) .marke span { display: none; } .navi.immer { flex-wrap: nowrap; } }
+@media (max-width: 480px) { .kopf:has(.navi.immer) .marke span { display: none; } .navi.immer { flex-wrap: wrap; gap: 0 .9rem; justify-content: flex-end; } .navi.immer a { white-space: nowrap; } }
 
 /* Fotos */
 .fotoband { margin: 0; height: clamp(16rem, 55vh, 34rem); overflow: hidden; background: var(--papier-2); }
