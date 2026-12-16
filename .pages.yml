@@ -61,9 +61,6 @@ content:
       - name: email
         label: Kontakt-E-Mail
         type: string
-      - name: telefon
-        label: Telefon
-        type: string
       - name: registergericht
         label: "Impressum: Registergericht (z. B. Amtsgericht Potsdam)"
         type: string

@@ -65,7 +65,7 @@ Auch die Texte der Hauptseite lassen sich in Pages CMS bearbeiten:
 1. [app.pagescms.org](https://app.pagescms.org) öffnen, mit GitHub anmelden.
 2. Falls nötig: **Install / Add repository** und **kulturkirche-hauptseite** freigeben.
 3. Das Repository **kulturkirche-hauptseite** öffnen und links **Texte der Webseite** wählen.
-4. Felder ausfüllen (z. B. Vorstand, IBAN, Telefon) und **Save** klicken. Nach etwa 1 Minute ist alles online.
+4. Felder ausfüllen (z. B. Vorstand, IBAN) und **Save** klicken. Nach etwa 1 Minute ist alles online.
 
 Leere Felder zeigen weiter den gelben Platzhalter. Wenn alles ausgefüllt ist, den Haken bei **Gelbe Hinweiskästen anzeigen** entfernen.
 
