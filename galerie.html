@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie – Kulturkirche Beuthen e.V.</title>
+  <meta name="description" content="Fotos der Dorfkirche Großbeuthen und von den Veranstaltungen der Kulturkirche Beuthen e.V.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/stil.css?v=20261216b">
+</head>
+<body>
+<header class="kopf">
+  <div class="huelle">
+    <a class="marke" href="index.html"><img src="assets/kirche.png" alt=""><span>Kulturkirche<small>Beuthen e.V.</small></span></a>
+    <nav class="navi immer" style="display:flex"><a href="index.html#termine">Termine</a><a href="index.html#kirche">Die Kirche</a><a href="galerie.html" aria-current="page">Galerie</a><a href="index.html#verein">Der Verein</a><a href="index.html#besuch">Besuch &amp; Kontakt</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="abschnitt">
+    <div class="huelle">
+      <span data-k="g01" class="ueberschrift-klein">Galerie</span>
+      <h1 data-k="g02">Die Kirche im Bild</h1>
+      <div class="galerie voll" id="kirchenbilder"><p class="hinweis">Fotos werden geladen …</p></div>
+    </div>
+  </section>
+
+  <section class="abschnitt getoent">
+    <div class="huelle">
+      <span data-k="g03" class="ueberschrift-klein">Rückblick</span>
+      <h2 data-k="g04">Aus unseren Veranstaltungen</h2>
+      <div id="eventbilder"><p class="hinweis">Fotos werden geladen …</p></div>
+    </div>
+  </section>
+</main>
+<dialog class="leuchtkasten" id="leuchtkasten"><button type="button" class="schliessen x" data-schliessen aria-label="Bild schließen">✕</button><img alt=""></dialog>
+
+<footer class="fuss-bereich">
+  <div class="huelle">
+    <div>
+      <img src="assets/logo-hell.png" alt="Kulturkirche Beuthen e.V.">
+      <p>Kultur und Begegnung in der Dorfkirche Großbeuthen.</p>
+    </div>
+    <div>
+      <h4>Seiten</h4>
+      <ul>
+        <li><a href="index.html#kirche">Die Kirche</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="index.html#verein">Der Verein</a></li>
+        <li><a class="link-termine" href="#">Alle Termine</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+    </div>
+    <div class="fuss-unten">© <span id="jahr"></span> Kulturkirche Beuthen e.V. · Webdesign von <a class="webdesign" href="https://service-paulsen.de" target="_blank" rel="noopener">Allroundservice Paulsen</a></div>
+  </div>
+</footer>
+
+<script src="assets/einstellungen.js?v=20261216b"></script>
+<script src="assets/termine.js?v=20261216b"></script>
+<script src="assets/inhalt.js?v=20261216b"></script>
+<script>
+  document.getElementById("jahr").textContent = new Date().getFullYear();
+  const termine = (window.TERMINE_SEITE || "").replace(/\/$/, "");
+  document.querySelectorAll(".link-termine").forEach((a) => (a.href = termine + "/"));
+
+  // Großansicht für alle Fotos auf der Seite
+  const kasten = document.getElementById("leuchtkasten");
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest(".galerie button[data-gross]");
+    if (!b || document.body.classList.contains("editor-an")) return;
+    const img = kasten.querySelector("img");
+    img.src = b.dataset.gross; img.alt = (b.querySelector("img") || {}).alt || "";
+    kasten.showModal();
+  });
+  kasten.addEventListener("click", () => kasten.close());
+
+  // Kirchenfotos: dieselben Fotos wie auf der Startseite (eine Quelle, Reihenfolge aus texte.json)
+  const kirche = document.getElementById("kirchenbilder");
+  fetch("index.html", { cache: "no-cache" }).then((r) => r.text()).then(async (html) => {
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const knoepfe = doc.querySelectorAll("#galerie .galerie button[data-gross]");
+    kirche.innerHTML = "";
+    knoepfe.forEach((b) => kirche.appendChild(document.importNode(b, true)));
+    try { const d = await KKInhalt.geladen; if (d) KKInhalt.anwenden(d); } catch (e) {}
+  }).catch(() => { kirche.innerHTML = '<p class="hinweis">Die Fotos konnten gerade nicht geladen werden.</p>'; });
+
+  // Veranstaltungsfotos: automatisch aus der Termine-Seite (Bild + weitere Fotos jeder Veranstaltung)
+  const ziel = document.getElementById("eventbilder");
+  Termine.laden(termine + "/daten/veranstaltungen.json").then(({ aktuell, vergangen }) => {
+    const liste = vergangen.concat(aktuell.slice().reverse());
+    const gruppen = liste.map((e) => {
+      const pfade = [];
+      [e.bild].concat(Array.isArray(e.galerie) ? e.galerie : []).forEach((p) => { if (p && pfade.indexOf(p) === -1) pfade.push(p); });
+      if (!pfade.length) return "";
+      const url = (p) => (/^https?:/i.test(p) ? p : termine + "/" + String(p).replace(/^\//, ""));
+      const titel = Termine.esc(e.titel);
+      return `<div class="event-gruppe">
+        <h3>${titel}</h3>
+        <p class="event-datum">${Termine.esc(Termine.datumText(e, true))} · <a href="${Termine.esc(termine + "/#t" + e._id)}">Zur Veranstaltung</a></p>
+        <div class="galerie voll">${pfade.map((p) => `<button type="button" data-gross="${Termine.esc(url(p))}"><img src="${Termine.esc(url(p))}" alt="Foto: ${titel}" loading="lazy"></button>`).join("")}</div>
+      </div>`;
+    }).filter(Boolean);
+    ziel.innerHTML = gruppen.length ? gruppen.join("") : '<p class="hinweis">Noch keine Fotos von Veranstaltungen.</p>';
+  }).catch(() => { ziel.innerHTML = '<p class="hinweis">Die Veranstaltungsfotos konnten gerade nicht geladen werden.</p>'; });
+</script>
+</body>
+</html>
