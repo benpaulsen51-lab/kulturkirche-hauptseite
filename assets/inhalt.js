@@ -5,7 +5,7 @@
    - "bilder": welches Foto oben (hero) und bei der Geschichte (kirche) steht.
    Leere Felder lassen den gelben Platzhalter stehen. */
 (function () {
-  var FOTOS = ["kirche-strasse", "kirche-turm", "kirche-turm-vorn", "kirche-baeume"];
+  var FOTOS = ["kirche-strasse", "kirche-turm", "kirche-turm-vorn", "kirche-baeume", "kirche-innen-empore", "kirche-innen-schiff", "kirche-kanzelaltar", "kirche-innen-stuehle", "kirche-winter", "kirche-innen-advent", "kirche-gottesdienst", "kirche-nacht", "kirche-blauer-himmel", "kirche-turm-abend", "kirche-fachwerk", "kirche-predigt", "kirche-altar-weihnacht"];
 
   // Nur einfache Auszeichnung zulassen: fett, kursiv, Zeilenumbruch, Links.
   function sauber(html) {
