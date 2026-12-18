@@ -6,7 +6,7 @@
   <title>Galerie – Kulturkirche Beuthen e.V.</title>
   <meta name="description" content="Fotos der Dorfkirche Großbeuthen und von den Veranstaltungen der Kulturkirche Beuthen e.V.">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="assets/stil.css?v=20261216c">
+  <link rel="stylesheet" href="assets/stil.css?v=20261218">
 </head>
 <body>
 <header class="kopf">
@@ -33,7 +33,6 @@
     </div>
   </section>
 </main>
-<dialog class="leuchtkasten" id="leuchtkasten"><button type="button" class="schliessen x" data-schliessen aria-label="Bild schließen">✕</button><img alt=""></dialog>
 
 <footer class="fuss-bereich">
   <div class="huelle">
@@ -61,24 +60,15 @@
   </div>
 </footer>
 
-<script src="assets/einstellungen.js?v=20261216c"></script>
-<script src="assets/termine.js?v=20261216c"></script>
-<script src="assets/inhalt.js?v=20261216c"></script>
+<script src="assets/einstellungen.js?v=20261218"></script>
+<script src="assets/termine.js?v=20261218"></script>
+<script src="assets/inhalt.js?v=20261218"></script>
+<script src="assets/bildbetrachter.js?v=20261218"></script>
 <script>
   document.getElementById("jahr").textContent = new Date().getFullYear();
   const termine = (window.TERMINE_SEITE || "").replace(/\/$/, "");
   document.querySelectorAll(".link-termine").forEach((a) => (a.href = termine + "/"));
 
-  // Großansicht für alle Fotos auf der Seite
-  const kasten = document.getElementById("leuchtkasten");
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest && e.target.closest(".galerie button[data-gross]");
-    if (!b || document.body.classList.contains("editor-an")) return;
-    const img = kasten.querySelector("img");
-    img.src = b.dataset.gross; img.alt = (b.querySelector("img") || {}).alt || "";
-    kasten.showModal();
-  });
-  kasten.addEventListener("click", () => kasten.close());
 
   // Kirchenfotos: dieselben Fotos wie auf der Startseite (eine Quelle, Reihenfolge aus texte.json)
   const kirche = document.getElementById("kirchenbilder");
