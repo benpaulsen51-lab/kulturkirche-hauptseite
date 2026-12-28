@@ -26,7 +26,7 @@ Ob ein Termin „aktuell“ oder „vergangen“ ist, ergibt sich automatisch au
 ### 2. GitHub Pages einschalten
 In jedem Repository: **Settings → Pages → Source: Deploy from a branch → Branch: main / (root) → Save**.
 Nach 1–2 Minuten sind die Seiten erreichbar, z. B.
-`https://BENUTZERNAME.github.io/kulturkirche-hauptseite/` und `https://BENUTZERNAME.github.io/kulturkirche-termine/`.
+`https://kulturkirche-beuthen.de` und `https://termine.kulturkirche-beuthen.de` (eigene Domain bei IONOS, DNS zeigt auf GitHub Pages).
 
 ### 3. Die beiden Seiten verbinden
 - In `hauptseite/assets/einstellungen.js` die Adresse der Termine-Seite eintragen.
