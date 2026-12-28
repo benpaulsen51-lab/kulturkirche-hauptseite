@@ -6,7 +6,7 @@
   <title>Galerie – Kulturkirche Beuthen e.V.</title>
   <meta name="description" content="Fotos der Dorfkirche Großbeuthen und von den Veranstaltungen der Kulturkirche Beuthen e.V.">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="assets/stil.css?v=20261228b">
+  <link rel="stylesheet" href="assets/stil.css?v=20261228c">
 </head>
 <body>
 <header class="kopf">
@@ -21,11 +21,12 @@
     <div class="huelle">
       <span data-k="g01" class="ueberschrift-klein">Galerie</span>
       <h1 data-k="g02">Die Kirche im Bild</h1>
+      <nav class="sprungliste" id="sprungliste" aria-label="Fotos nach Veranstaltung"></nav>
       <div class="galerie voll" id="kirchenbilder"><p class="hinweis">Fotos werden geladen …</p></div>
     </div>
   </section>
 
-  <section class="abschnitt getoent">
+  <section class="abschnitt getoent" id="veranstaltungen">
     <div class="huelle">
       <span data-k="g03" class="ueberschrift-klein">Rückblick</span>
       <h2 data-k="g04">Aus unseren Veranstaltungen</h2>
@@ -60,10 +61,10 @@
   </div>
 </footer>
 
-<script src="assets/einstellungen.js?v=20261228b"></script>
-<script src="assets/termine.js?v=20261228b"></script>
-<script src="assets/inhalt.js?v=20261228b"></script>
-<script src="assets/bildbetrachter.js?v=20261228b"></script>
+<script src="assets/einstellungen.js?v=20261228c"></script>
+<script src="assets/termine.js?v=20261228c"></script>
+<script src="assets/inhalt.js?v=20261228c"></script>
+<script src="assets/bildbetrachter.js?v=20261228c"></script>
 <script>
   document.getElementById("jahr").textContent = new Date().getFullYear();
   const termine = (window.TERMINE_SEITE || "").replace(/\/$/, "");
@@ -90,13 +91,16 @@
       if (!pfade.length) return "";
       const url = (p) => (/^https?:/i.test(p) ? p : termine + "/" + String(p).replace(/^\//, ""));
       const titel = Termine.esc(e.titel);
-      return `<div class="event-gruppe">
-        <h3>${titel}</h3>
+      return `<div class="event-gruppe" id="ev-${e._id}">
+        <h3><a href="${Termine.esc(termine + "/#t" + e._id)}">${titel}</a></h3>
         <p class="event-datum">${Termine.esc(Termine.datumText(e, true))} · <a href="${Termine.esc(termine + "/#t" + e._id)}">Zur Veranstaltung</a></p>
         <div class="galerie voll">${pfade.map((p) => `<button type="button" data-gross="${Termine.esc(url(p))}"><img src="${Termine.esc(url(p))}" alt="Foto: ${titel}" loading="lazy"></button>`).join("")}</div>
       </div>`;
     }).filter(Boolean);
     ziel.innerHTML = gruppen.length ? gruppen.join("") : '<p class="hinweis">Noch keine Fotos von Veranstaltungen.</p>';
+    const mitFotos = liste.filter((e) => e.bild || (Array.isArray(e.galerie) && e.galerie.length));
+    if (mitFotos.length) document.getElementById("sprungliste").innerHTML = '<span>Fotos von:</span>' +
+      mitFotos.map((e) => `<a href="#ev-${e._id}">${Termine.esc(e.titel)} <small>${Termine.esc(String(e._start.getFullYear()))}</small></a>`).join("");
   }).catch(() => { ziel.innerHTML = '<p class="hinweis">Die Veranstaltungsfotos konnten gerade nicht geladen werden.</p>'; });
 </script>
 </body>

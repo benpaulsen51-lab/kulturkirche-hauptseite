@@ -207,3 +207,13 @@ dialog.bildbetrachter img { display: block; user-select: none; -webkit-user-sele
 .bb-zaehler { position: fixed; bottom: 1rem; left: 50%; transform: translateX(-50%); color: #fff; font-family: var(--sans); font-size: .9rem; background: rgba(0,0,0,.45); padding: .2rem .7rem; border-radius: 1rem; }
 dialog.bildbetrachter .schliessen.x { position: fixed; top: 1rem; right: 1rem; }
 @media (max-width: 600px) { .bb-pfeil { width: 2.6rem; height: 2.6rem; font-size: 1.7rem; } .bb-zurueck { left: .4rem; } .bb-weiter { right: .4rem; } }
+
+.sprungliste { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 0 0 1.8rem; font-family: var(--sans); font-size: .9rem; }
+.sprungliste:empty { display: none; }
+.sprungliste span { color: #7a7266; margin-right: .2rem; }
+.sprungliste a { text-decoration: none; color: var(--tinte); border: 1px solid var(--linie); border-radius: 2rem; padding: .3rem .85rem; background: var(--papier); }
+.sprungliste a:hover { border-color: var(--akzent); color: var(--akzent); }
+.sprungliste small { color: #7a7266; }
+.event-gruppe { scroll-margin-top: 5rem; }
+.event-gruppe h3 a { color: inherit; text-decoration: none; }
+.event-gruppe h3 a:hover { color: var(--akzent); text-decoration: underline; }
